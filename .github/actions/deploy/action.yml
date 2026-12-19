@@ -116,7 +116,7 @@ runs:
             owner: context.repo.owner,
             repo: context.repo.repo,
             ref: 'refs/tags/deployment/main',
-            sha: context.sha
+            sha: '${{ steps.git-checkout.outputs.commit }}'
           })
       continue-on-error: false
 
